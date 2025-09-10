@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- LINK PARA CSS EXTERNO -->
+    <link rel="stylesheet" href="./styles/styles.css" />
+
+    <!-- LINK PARA JAVASCRIPT EXTERNO -->
+    <script src="./scripts/script.js" defer></script>
+  </head>
+  <body>
+    <section class="container">
+      <div class="image_container">
+        <h1>
+          Crie sua conta <br />
+          da Fiel!
+        </h1>
+        <p>
+          O Corinthians não é um time que tem uma torcida, <br />
+          <!-- <br /> Quebra de linha -->
+          o Corinthians é uma torcida que tem um time!
+        </p>
+      </div>
+      <form id="cadastroForm">
+        <div class="title">
+          <h1>Cadastre-se</h1>
+          <p>
+            Preencha os campos abaixo e torne-se mais um louco do bando de
+            loucos!
+          </p>
+        </div>
+
+        <div class="input_data">
+          <input type="text" id="nome" name="nome" required />
+          <label for="">Nome</label>
+        </div>
+
+        <div class="input_data">
+          <input type="email" id="email" name="email" required />
+          <label for="">Email</label>
+        </div>
+
+        <div class="input_data">
+          <input type="password" id="senha" name="senha" required />
+          <label for="">Senha</label>
+        </div>
+
+        <div class="input_data">
+          <input
+            type="password"
+            id="confrimsenha"
+            name="confirmsenha"
+            required
+          />
+          <label for="">Confirmar senha</label>
+        </div>
+
+        <div class="input_data">
+          <input type="tel" id="telefone" name="telefone" required />
+          <label for="">Telefone</label>
+        </div>
+
+        <div class="input_data">
+          <input type="text" id="cpf" name="cpf" required />
+          <label for="">CPF</label>
+        </div>
+
+        <div class="input_data">
+          <input type="text" id="rg" name="rg" required />
+          <label for="">RG</label>
+        </div>
+
+        <div class="btnArea">
+          <p class="msgError"></p>
+          <button id="btnSubmit" type="submit">Enviar</button>
+        </div>
+      </form>
+    </section>
+  </body>
+</html>
